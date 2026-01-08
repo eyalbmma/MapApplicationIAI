@@ -1,0 +1,85 @@
+{
+  "Polygons": [
+    {
+      "Id": "a2056982-447e-4361-a31c-0f3d9dbabd32",
+      "Type": "Feature",
+      "Geometry": {
+        "Type": "Polygon",
+        "Coordinates": [
+          [
+            [
+              34.915075024676234,
+              31.874663968438487
+            ],
+            [
+              35.22254431478646,
+              31.81161374763052
+            ],
+            [
+              35.151167515296585,
+              31.584745032729796
+            ],
+            [
+              34.86840557885591,
+              31.67251777930828
+            ],
+            [
+              34.915075024676234,
+              31.874663968438487
+            ]
+          ]
+        ]
+      },
+      "Properties": {
+        "Name": "p2"
+      }
+    }
+  ],
+  "Objects": [
+    {
+      "Id": "df2de77d-59a4-43ed-bac0-34b1d123907c",
+      "Type": "Feature",
+      "Geometry": {
+        "Type": "Point",
+        "Coordinates": [
+          35.04345,
+          32.231281
+        ]
+      },
+      "Properties": {
+        "Name": "object1",
+        "Symbol": "Marker"
+      }
+    },
+    {
+      "Id": "944fc980-f678-4510-9464-39d7dfa1a993",
+      "Type": "Feature",
+      "Geometry": {
+        "Type": "Point",
+        "Coordinates": [
+          34.880311,
+          31.173875
+        ]
+      },
+      "Properties": {
+        "Name": "object2",
+        "Symbol": "Jeep"
+      }
+    },
+    {
+      "Id": "4ff8c277-dfd5-4221-8199-e403c81a18d7",
+      "Type": "Feature",
+      "Geometry": {
+        "Type": "Point",
+        "Coordinates": [
+          35.61055,
+          31.802099
+        ]
+      },
+      "Properties": {
+        "Name": "object3",
+        "Symbol": "Marker"
+      }
+    }
+  ]
+}

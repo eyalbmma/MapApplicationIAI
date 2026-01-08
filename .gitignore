@@ -1,0 +1,31 @@
+# --- Client (React/Vite) ---
+Client/node_modules/
+Client/dist/
+Client/build/
+Client/.vite/
+Client/.env
+Client/.env.*
+!Client/.env.example
+
+# --- Server (.NET) ---
+Server/**/bin/
+Server/**/obj/
+Server/.vs/
+Server/**/*.user
+Server/**/*.suo
+
+# --- OS / Tools ---
+.DS_Store
+Thumbs.db
+
+
+
+# VS / Rider / IDE folders (any depth)
+**/.vs/
+**/.vscode/
+**/.idea/
+
+# .NET build outputs (any depth)
+**/bin/
+**/obj/
+
